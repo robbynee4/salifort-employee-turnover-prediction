@@ -69,9 +69,10 @@ Predictive results should support responsible HR investigations and employee-foc
 
 | File | Purpose |
 |---|---|
-| [`Salifort_Employee_Turnover_Prediction.ipynb`](Salifort_Employee_Turnover_Prediction.ipynb) | Complete notebook with code, saved charts, tables, model evaluation, and recommendations |
+| [`Salifort_Employee_Turnover_Prediction_Portfolio.ipynb`](Salifort_Employee_Turnover_Prediction_Portfolio.ipynb) | Complete notebook with code, saved charts, tables, model evaluation, and recommendations |
 | [`HR_capstone_dataset.csv`](HR_capstone_dataset.csv) | Employee data used in the analysis |
 | [`requirements.txt`](requirements.txt) | Python package dependencies |
+| [`Salifort_Motors_Executive_Summary_GitHub.pdf`](Salifort_Motors_Executive_Summary_GitHub.pdf) | One-page executive summary of model results and business recommendations |
 
 ## How to reproduce the analysis
 
@@ -80,7 +81,7 @@ Predictive results should support responsible HR investigations and employee-foc
    ```bash
    python -m pip install -r requirements.txt
    ```
-3. Open `Salifort_Employee_Turnover_Prediction.ipynb` in Jupyter.
+3. Open `Salifort_Employee_Turnover_Prediction_Portfolio.ipynb` in Jupyter.
 4. Set the working directory to the repository folder (containing `HR_capstone_dataset.csv`) and run the notebook cells in order.
 
 The notebook loads `HR_capstone_dataset.csv` using a relative filename and uses `./` as the model-saving directory. That directory must be writable when executing cells that save models. The uploaded notebook contains saved outputs for viewing on GitHub without running Python. **A clean, start-to-finish run in a separate environment has not yet been independently verified**; package versions are not pinned in the current `requirements.txt`.
